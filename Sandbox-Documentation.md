@@ -58,6 +58,7 @@ Returns the columns that have _datetime_ values in a particular dataset.
 `from battlefin import BattleFin  `  
 `bf = BattleFin()  `  
 `bf.getDateColumns('ensemble_testset')`  
+***  
 
 ### getDatasets()  
 Returns the datasets that you are entitled to use. You can copy and paste these names into the get methods in order to actually get them into your environment.  
@@ -66,7 +67,8 @@ Returns the datasets that you are entitled to use. You can copy and paste these 
 `from battlefin import BattleFin  `  
 `bf = BattleFin()  `  
 `bf.getDatasets()`  
-***
+***  
+
 ### getDistinctValues(_datasetName, column_)  
 Returns up to 50 distinct values for a column.  
 
@@ -77,7 +79,8 @@ Returns up to 50 distinct values for a column.
 `from battlefin import BattleFin  `  
 `bf = BattleFin()  `  
 `bf.getDistinctVales('test_dataset', 'test_column')`    
-***
+***  
+
 ### educationalTrackSubmit(_fileName_)  
 Submits a file name for the educational track. Use this to submit the data samples.  
 
