@@ -47,7 +47,7 @@ Returns the columns in a particular dataset
 **Example:**  
 `from battlefin import BattleFin  `  
 `bf = BattleFin()  `  
-`df = bf.getColumns('ensemble_testset')`  
+`bf.getColumns('ensemble_testset')`  
 ***
 ### getDateColumns(_datasetName_)
 Returns the columns that have _datetime_ values in a particular dataset. 
@@ -57,7 +57,33 @@ Returns the columns that have _datetime_ values in a particular dataset.
 **Example:**  
 `from battlefin import BattleFin  `  
 `bf = BattleFin()  `  
-`df = bf.getDateColumns('ensemble_testset')`  
+`bf.getDateColumns('ensemble_testset')`  
 
 ### getDatasets()  
 Returns the datasets that you are entitled to use. You can copy and paste these names into the get methods in order to actually get them into your environment.  
+
+**Example:**  
+`from battlefin import BattleFin  `  
+`bf = BattleFin()  `  
+`bf.getDatasets()`  
+***
+### getDistinctValues(_datasetName, column_)  
+Returns up to 50 distinct values for a column.  
+
+**datasetName** -> The name of the dataset whose columns you want to browse.  
+**column** -> The column you want to get distinct values for.  
+
+**Example:**  
+`from battlefin import BattleFin  `  
+`bf = BattleFin()  `  
+`bf.getDistinctVales('test_dataset', 'test_column')`    
+***
+### educationalTrackSubmit(_fileName_)  
+Submits a file name for the educational track. Use this to submit the data samples.  
+
+**fileName** -> full name of the file you want to submit a sample of.  
+**Example:**  
+`from battlefin import BattleFin  `  
+`bf = BattleFin()  `  
+`bf.educationalTrackSubmit('webscraping_sample.csv')`    
+
